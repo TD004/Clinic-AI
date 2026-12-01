@@ -6,7 +6,7 @@ A clinical decision-support prototype where patients log vitals and symptoms, an
 
 ![Screenshot placeholder: patient dashboard](PatientDashboard1.png)
 ![Screenshot placeholder: Patient dashboard](PatientDashboard2.png))
-![Screenshot placeholder: Patient dashboard]([(PatientDashboard3.png))
+![Screenshot placeholder: Patient dashboard]((PatientDashboard3.png))
 
 ---
 
