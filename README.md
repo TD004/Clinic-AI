@@ -4,8 +4,9 @@ A clinical decision-support prototype where patients log vitals and symptoms, an
 
 > **Disclaimer:** This is a learning/portfolio prototype. It is **not** a medical device, has **not** been clinically validated, and must **not** be used with real patient data or for real medical decisions. All data in demos should be fictional.
 
-![Screenshot placeholder: patient dashboard](docs/patient-dashboard.png)
-![Screenshot placeholder: doctor review queue](docs/doctor-dashboard.png)
+![Screenshot placeholder: patient dashboard]([docs/patientdashboard.png](https://github.com/TD004/Clinic-AI/blob/main/PatientDashboard1.png))
+![Screenshot placeholder: Patient dashboard]([docs/doctor-dashboard.png](https://github.com/TD004/Clinic-AI/blob/main/PatientDashboard2.png))
+![Screenshot placeholder: Patient dashboard]([docs/doctor-dashboard.png](https://github.com/TD004/Clinic-AI/blob/main/PatientDashboard3.png))
 
 ---
 
