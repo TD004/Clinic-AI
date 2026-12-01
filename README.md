@@ -237,8 +237,5 @@ Check retrieval quality with `python check_rag.py` and tune `min_score` in `know
 
 ## Author
 
-Your Name, [GitHub](https://github.com/your-username), [LinkedIn](https://linkedin.com/in/your-profile)
+TD, [GitHub](https://github.com/TD004)
 
-## License
-
-Add a license of your choice (for example MIT) before publishing.
